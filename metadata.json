@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pro Baseball 3D",
+  "description": "A 3D arcade baseball game where you face off against a pitcher. Features real-time physics, dynamic 3D graphics, and AI-powered color commentary by Gemini.",
+  "requestFramePermissions": []
+}
